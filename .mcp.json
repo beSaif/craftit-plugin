@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "craftit": {
+      "type": "http",
+      "url": "https://craftit.here/mcp"
+    }
+  }
+}

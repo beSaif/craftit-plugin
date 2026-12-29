@@ -1,0 +1,18 @@
+{
+  "name": "craftit",
+  "displayName": "CraftIt",
+  "version": "0.1.0",
+  "description": "Build a web app with Claude and put it live on CraftIt: hosting with a database, sign-in, email, scheduled jobs and logs. Connects Claude to CraftIt and adds a skill for building, changing and moving apps.",
+  "author": {
+    "name": "CraftIt",
+    "email": "contact@craftit.here",
+    "url": "https://craftit.here"
+  },
+  "homepage": "https://craftit.here",
+  "documentationUrl": "https://craftit.here/mcp-server",
+  "privacyPolicyUrl": "https://craftit.here/privacy",
+  "termsOfServiceUrl": "https://craftit.here/terms",
+  "icon": "icon.png",
+  "license": "MIT",
+  "keywords": ["hosting", "deploy", "go", "react", "sqlite", "mcp"]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "craftit",
+  "description": "CraftIt's plugin for Claude",
+  "owner": { "name": "CraftIt", "email": "contact@craftit.here" },
+  "plugins": [
+    {
+      "name": "craftit",
+      "source": "./",
+      "description": "Build a web app with Claude and put it live on CraftIt."
+    }
+  ]
+}
