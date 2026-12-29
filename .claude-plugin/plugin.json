@@ -12,7 +12,7 @@
   "documentationUrl": "https://craftit.here/mcp-server",
   "privacyPolicyUrl": "https://craftit.here/privacy",
   "termsOfServiceUrl": "https://craftit.here/terms",
-  "icon": "icon.png",
+  "icon": ".claude-plugin/icon.png",
   "license": "MIT",
   "keywords": ["hosting", "deploy", "go", "react", "sqlite", "mcp"]
 }
